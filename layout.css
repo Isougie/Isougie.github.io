@@ -1,0 +1,133 @@
+/* // =====================================================
+   //    layout.css
+   //    Purpose: Page layouts, floating, grid, flexbox, media queries
+   //    ===================================================== */
+
+/* // Tutorial 5 Requirement: Implement flex/flexbox */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.hero-text {
+  flex: 2;
+}
+
+.hero-img {
+  flex: 1;
+  max-width: 260px;
+}
+
+/* // Tutorial 3 Requirement: Create a grid layout */
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+/* // Tutorial 3 Requirement: Use both block and floating elements */
+.about-section {
+  display: block;
+  margin-bottom: 25px;
+}
+
+/* // Tutorial 3 Requirement: Create a floated layout */
+.float-img {
+  float: right;
+  width: 150px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.skills-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.skill-card {
+  flex: 1;
+}
+
+/* // Tutorial 3 Requirement: Handle overflow */
+.overflow-box {
+  max-height: 150px;
+  overflow: auto;
+  margin-bottom: 25px;
+}
+
+/* // Tutorial 3 Requirement: Experiment with relative and absolute positioning */
+.position-demo {
+  position: relative;
+  margin-top: 25px;
+  min-height: 120px;
+}
+
+.badge {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background-color: #087e8b;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+}
+
+.form-section {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* // Tutorial 5 Requirement: Responsive design using @media */
+@media screen and (max-width: 800px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid-section {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .main-nav li {
+    display: block;
+    text-align: center;
+  }
+
+  .float-img {
+    float: none;
+    display: block;
+    margin: 0 auto 20px auto;
+  }
+
+  .badge {
+    position: relative;
+    display: inline-block;
+    right: auto;
+    top: auto;
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  main {
+    padding: 15px;
+  }
+
+  .site-header {
+    padding: 20px 10px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

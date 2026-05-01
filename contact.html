@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- // Tutorial 1 Requirement: Set metadata of the document -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact and feedback page for Faith's portfolio.">
+  <meta name="author" content="Faith Isougie">
+  <title>Faith's Tech Journey | Contact</title>
+
+  <!-- // Tutorial 1 Requirement: Link to CSS file(s) -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+  <!-- // Instructor Note: Valid HTML comments are used with the requested // labeling style. -->
+  <header class="site-header">
+    <h1>Contact &amp; Feedback</h1>
+    <p>Share your thoughts about my portfolio</p>
+  </header>
+
+  <!-- // Tutorial 1 Requirement: Include navigation list with hypertext links -->
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">About Me &amp; Skills</a></li>
+      <li><a href="contact.html">Contact &amp; Feedback</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contact-intro">
+      <h2>Send a Message</h2>
+      <p>Please complete the form below. Fields marked with an asterisk (*) are required.</p>
+    </section>
+
+    <section class="form-section">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="topic">Reason for Contact</label>
+          <select id="topic" name="topic">
+            <option value="feedback">Website Feedback</option>
+            <option value="question">Question</option>
+            <option value="networking">Networking</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Feedback Details</legend>
+
+          <p>How did you find this website?</p>
+          <label><input type="radio" name="source" value="class"> Class Project</label>
+          <label><input type="radio" name="source" value="friend"> Friend</label>
+          <label><input type="radio" name="source" value="online"> Online</label>
+
+          <p>What pages did you review?</p>
+          <label><input type="checkbox" name="page" value="home"> Home</label>
+          <label><input type="checkbox" name="page" value="skills"> Skills</label>
+          <label><input type="checkbox" name="page" value="contact"> Contact</label>
+
+          <label for="rating">Rate the website from 1 to 10</label>
+          <input type="range" id="rating" name="rating" min="1" max="10">
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Feedback</button>
+        <button type="reset">Clear Form</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Faith Isougie. Thank you for visiting.</p>
+  </footer>
+</body>
+</html>
